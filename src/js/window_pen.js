@@ -512,7 +512,7 @@ export class PenSystem extends ToolWindow {
         var basesize = distance * 2;
         // ペンの太さ（最小１、最大200）
         var size = Math.min(
-          200,
+          100,
           Math.max(1, parseInt((basesize * 100) / this.axpObj.scale)),
         );
 
@@ -585,7 +585,7 @@ export class PenSystem extends ToolWindow {
         //console.log('difference_x:', typeof difference_x, difference_x);
         // ※Mac環境の場合、入力値が小数点を含むため、整数化が必要
         let index = Math.trunc(
-          Math.max(1, Math.min(200, Number(this.base_index) + difference_x)),
+          Math.max(1, Math.min(100, Number(this.base_index) + difference_x)),
         );
         //console.log('index:', typeof index, index);
         let size = this.setIndex(index);
