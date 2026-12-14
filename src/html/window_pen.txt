@@ -21,8 +21,8 @@
                 </form>
                 <!-- ペンの太さ -->
                 <form id="axp_pen_form_penSize" class="axpc_range axpc_text_border">
-                    <input type="range" id="axp_pen_range_penSize" name="volume" min="1" max="100" value="1" step="1"
-                        class="axpc_MSG" data-msg="@PEN0003">
+                        <input type="range" id="axp_pen_range_penSize" name="volume" min="1" max="200" value="1" step="1"
+                            class="axpc_MSG" data-msg="@PEN0003">
                     <div class="axpc_range_label">${_("@PEN.SIZE")}</div>
                     <div class="axpc_range_value"><output name="result"></output></div>
                 </form>
